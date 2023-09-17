@@ -1,6 +1,7 @@
 # dev tips
 
 - [[vscode]]
+- [[git]]
 
 # devops
 

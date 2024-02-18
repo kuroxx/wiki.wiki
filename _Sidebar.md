@@ -1,3 +1,5 @@
+- [[Home]]
+
 # dev tips
 
 - [[vscode]]

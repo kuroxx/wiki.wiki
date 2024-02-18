@@ -1,5 +1,3 @@
-# Git tips & best practices
-
 - ref: [Git Commit Best Practices](https://gist.github.com/luismts/495d982e8c5b1a0ced4a57cf3d93cf60)
 
 ## Basic rules

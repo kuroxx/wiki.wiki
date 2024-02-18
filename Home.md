@@ -1,3 +1,3 @@
-Welcome to my Wiki! 
+# Welcome to my Wiki! 
 
-Here is a list of useful resources I found throughtout my coding journey~
+Here is a list of useful resources I found throughout my coding journey~

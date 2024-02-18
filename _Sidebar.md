@@ -1,10 +1,5 @@
 - [[Home]]
 
-# dev tips
-
-- [[vscode]]
+- [[VSCode productivity tips]]
 - [[Git tips & best practices]]
-
-# devops
-
 - [[github-actions]]

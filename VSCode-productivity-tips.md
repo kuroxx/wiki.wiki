@@ -1,5 +1,3 @@
-# VSCode productivity tips
-
 - For mac
 
 | Shortcut                | Description                               |
